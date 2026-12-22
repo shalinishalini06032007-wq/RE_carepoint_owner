@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "177384159699",
+    "project_id": "recarepoint",
+    "storage_bucket": "recarepoint.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:177384159699:android:9b2e121836ff2f6545d726",
+        "android_client_info": {
+          "package_name": "com.example.recarepoint"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "177384159699-st2gbm7p2eu9lpaccm0l3ch03i9ha4j2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.recarepoint",
+            "certificate_hash": "b3b31ba412dd855125755a24dadf84605d764af9"
+          }
+        },
+        {
+          "client_id": "177384159699-5aqles6hlq55e7vel7o80ati9fbpi8ov.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwCPciMRPOweibFb9NHl6tAAq48SHLhlg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "177384159699-5aqles6hlq55e7vel7o80ati9fbpi8ov.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "177384159699-n6dd4p8bbutfc7u4ed40fo6guvntjgca.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.recarepointowner"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:177384159699:android:299d19e6c59379f445d726",
+        "android_client_info": {
+          "package_name": "com.example.recarepointowner"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "177384159699-fp03ckf42h81pr5sc55eu9ni1qnepr68.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.recarepointowner",
+            "certificate_hash": "b3b31ba412dd855125755a24dadf84605d764af9"
+          }
+        },
+        {
+          "client_id": "177384159699-5aqles6hlq55e7vel7o80ati9fbpi8ov.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwCPciMRPOweibFb9NHl6tAAq48SHLhlg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "177384159699-5aqles6hlq55e7vel7o80ati9fbpi8ov.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "177384159699-n6dd4p8bbutfc7u4ed40fo6guvntjgca.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.recarepointowner"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
