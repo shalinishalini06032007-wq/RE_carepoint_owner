@@ -37,11 +37,11 @@ class _EditPageState extends State<EditPage> {
         foregroundColor: Colors.white,
       ),
       body: SingleChildScrollView(
-      padding: const EdgeInsets.all(20),
+      padding: EdgeInsets.all(20),
       child: Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-       const Text(
+       Text(
         'Update Your Details',
         style: TextStyle(
           fontSize: 22,
@@ -57,7 +57,7 @@ class _EditPageState extends State<EditPage> {
           border: OutlineInputBorder(),
         ),
       ),
-      const SizedBox(height: 16),
+       SizedBox(height: 16),
 
       TextField(
         controller: emailController,
@@ -67,18 +67,18 @@ class _EditPageState extends State<EditPage> {
           border: OutlineInputBorder(),
         ),
       ),
-      const SizedBox(height: 16),
+      SizedBox(height: 16),
 
       TextField(
         controller: phoneController,
         keyboardType: TextInputType.phone,
-        decoration: const InputDecoration(
+        decoration: InputDecoration(
           labelText: 'Phone Number',
           prefixIcon: Icon(Icons.phone),
           border: OutlineInputBorder(),
         ),
       ),
-      const SizedBox(height: 16),
+      SizedBox(height: 16),
 
       TextField(
         controller: showroomController,
