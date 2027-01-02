@@ -34,13 +34,11 @@ class AuthProvider extends ChangeNotifier {
       _status = AuthStatus.error;
       _errorMessage = e.toString();
     }
-
     notifyListeners();
   }
 
   Future<void> signOut() async {
     await _authServices.signOut();
-
     _status = AuthStatus.initial;
     notifyListeners();
   }
