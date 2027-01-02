@@ -126,7 +126,7 @@ class _PhoneLoginPageState extends State<PhoneLoginPage> {
         title: const Text('Phone Login'),
       ),
       body: Padding(
-        padding: const EdgeInsets.all(24),
+        padding:  EdgeInsets.all(24),
         child: Column(
           mainAxisAlignment: MainAxisAlignment.start,
           children: [
@@ -134,7 +134,7 @@ class _PhoneLoginPageState extends State<PhoneLoginPage> {
               controller: phoneController,
               keyboardType: TextInputType.phone,
               maxLength: 10,
-              decoration: const InputDecoration(
+              decoration:  InputDecoration(
                 labelText: 'Phone Number',
                 prefixText: '+91 ',
                 border: OutlineInputBorder(),
@@ -148,7 +148,7 @@ class _PhoneLoginPageState extends State<PhoneLoginPage> {
                 controller: otpController,
                 keyboardType: TextInputType.number,
                 maxLength: 6,
-                decoration: const InputDecoration(
+                decoration:  InputDecoration(
                   labelText: 'Enter OTP',
                   border: OutlineInputBorder(),
                 ),
@@ -166,7 +166,7 @@ class _PhoneLoginPageState extends State<PhoneLoginPage> {
                 width: double.infinity,
                 height: 50,
                 decoration: BoxDecoration(
-                  color: const Color(0xFFB3262D),
+                  color:  Color(0xFFB3262D),
                   borderRadius: BorderRadius.circular(15),
                 ),
                 child: Center(
